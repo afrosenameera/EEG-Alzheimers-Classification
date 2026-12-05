@@ -1,0 +1,26 @@
+=== Data ===
+Participants: 65 (36 AD, 29 CN); features: 228
+Missing values: 0; zero-variance features: 0
+Epochs: 53,150 total, 656 rejected (1.23%), mean 818 per participant
+
+=== Channel-averaged group means (CN vs AD) and Mann-Whitney p ===
+relative delta     CN 0.848  AD 0.858  p = 0.28
+relative theta     CN 0.066  AD 0.076  p = 1.8e-05
+relative alpha     CN 0.053  AD 0.034  p = 0.00065
+theta/alpha ratio  CN 1.847  AD 2.802  p = 1.8e-05
+
+=== Feature correlation ===
+Median |r| = 0.33; pairs with |r| > 0.8: 8.9%
+
+=== Out-of-fold errors, one 5-fold pass on 52 development people ===
+LogReg L2: 11 errors (7 AD called CN, 4 CN called AD)
+LogReg L1: 11 errors (4 AD called CN, 7 CN called AD)
+
+=== Coefficients refit on 52 development people ===
+L1: best C = 100, non-zero features = 46 of 228
+L2: C = 0.03, non-zero features = 228 of 228
+  L1 top 3: O2_gamma_abs (-3.596), T5_beta_abs (-3.493), T3_beta_abs (-3.180)
+  L2 top 3: T3_beta_abs (-0.105), T5_beta_abs (-0.098), O2_beta_abs (-0.088)
+
+=== Held-out ===
+95% Wilson interval for 11/13 correct: 0.58-0.96
