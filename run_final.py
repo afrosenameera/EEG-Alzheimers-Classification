@@ -219,7 +219,6 @@ def eda(df, X, y, psd, freqs, out):
 
 def save(fig, out, name):
     fig.tight_layout()
-    fig.savefig(os.path.join(out, name + ".pdf"))
     fig.savefig(os.path.join(out, name + ".png"), dpi=300)
     plt.close(fig)
 
