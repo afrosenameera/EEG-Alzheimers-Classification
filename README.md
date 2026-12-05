@@ -45,6 +45,7 @@ Scripts should be executed sequentially. Each script generates output in its res
 | 5 | `inspect_external.py` | (Optional) Displays information on the external data, including folder and file structure. | - |
 | 6 | `external_test.py` | Extracts 7 averaged electrode features. Trains on ds004504 and evaluates once on the 159 external participants. Uses logistic regression. | `external_results/` |
 | 7 | `external_compare.py` | Applies external validation to all models. | `external_compare_results/` |
+| 8 | `report_figures.py` | Makes the extra figures and numbers used in the report: correlation matrix, L1/L2 confusion matrices, L1/L2 coefficients, Mann–Whitney tests, and epoch counts. |
 
 `run_all.sh` executes scripts 1-4, 6 and 7 at once. `requirements.txt` lists required Python packages. Output directories are generated automatically.
 
@@ -101,6 +102,7 @@ python3 check_features.py   --features final_results/features.csv --out feature_
 python3 inspect_external.py --root dataset
 python3 external_test.py    --features final_results/features.csv --ext dataset --out external_results --loose-fs 128
 python3 external_compare.py --out external_compare_results
+python3 report_figures.py   --features final_results/features.csv --out report_figures
 ```
 
 ### Options
