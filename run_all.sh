@@ -8,4 +8,5 @@ python3 model_visuals.py    --features final_results/features.csv --out model_vi
 python3 check_features.py   --features final_results/features.csv --out feature_checks
 python3 external_test.py    --features final_results/features.csv --ext dataset --out external_results --loose-fs 128
 python3 external_compare.py --out external_compare_results
+python3 report_figures.py   --features final_results/features.csv --out report_figures
 echo "All done."
