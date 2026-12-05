@@ -1,0 +1,5 @@
+test,n_AD,n_CN,roc_auc,accuracy,sensitivity (AD caught),specificity (CN correct)
+Internal CV (ds004504),36,29,0.843,,,
+"External, as is",57,102,0.688,0.497,0.825,0.314
+"External, site re-centered",57,102,0.719,0.654,0.649,0.657
+"External re-centered, 128 Hz only",24,102,0.686,0.635,0.542,0.657

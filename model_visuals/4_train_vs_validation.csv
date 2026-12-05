@@ -1,0 +1,6 @@
+model,train,train_sd,val,val_sd,gap
+Logistic Reg. (L1),0.951,0.067,0.779,0.133,0.172
+Logistic Reg. (L2),0.944,0.071,0.76,0.103,0.184
+SVM (RBF),0.91,0.139,0.698,0.136,0.212
+Random Forest,0.999,0.006,0.736,0.129,0.263
+Neural Net (MLP),0.998,0.009,0.79,0.107,0.208

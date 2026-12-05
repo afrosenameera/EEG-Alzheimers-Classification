@@ -1,0 +1,16 @@
+participants,65
+AD,36
+CN,29
+features,228
+n_missing,0
+n_zero_variance,0
+chunks_total,53150
+chunks_rejected,656
+pct_chunks_rejected,1.23
+band_coverage_mean,1.0
+rel_alpha_AD,0.0338
+rel_alpha_CN,0.0526
+theta_alpha_AD,2.802
+theta_alpha_CN,1.847
+age_AD,66.4 +/- 7.9
+age_CN,67.9 +/- 5.4

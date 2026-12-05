@@ -1,0 +1,4 @@
+model,selected_as_best,accuracy,precision,recall,f1,roc_auc,n_test
+Gradient Boosting,True,0.769,1.0,0.571,0.727,0.952,13
+LogReg L1,False,0.846,1.0,0.714,0.833,0.881,13
+LogReg L2,False,0.769,0.833,0.714,0.769,0.833,13

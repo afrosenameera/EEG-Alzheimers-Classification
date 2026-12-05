@@ -1,0 +1,19 @@
+ROC (one 5-fold pass, 52 people) Logistic Regression (L1): AUC 0.871
+ROC (one 5-fold pass, 52 people) SVM (RBF kernel): AUC 0.727
+ROC (one 5-fold pass, 52 people) Random Forest: AUC 0.812
+ROC (one 5-fold pass, 52 people) Neural Network (MLP): AUC 0.856
+Boundary plot, Logistic regression: one straight line: training accuracy 0.731
+Boundary plot, SVM (RBF): a bendy boundary that can wrap around people: training accuracy 0.885
+RF top 5: Share of slow (theta) waves, front (right); Amount of active (beta) waves, back (right); Slow÷relaxed ratio, back (right); Amount of relaxed (alpha) waves, back (right); Share of active (beta) waves, side (left)
+Train vs validation (5x10 nested CV) Logistic Reg. (L1): train 0.951, validation 0.779 +/- 0.133, gap 0.172
+Train vs validation (5x10 nested CV) Logistic Reg. (L2): train 0.944, validation 0.760 +/- 0.103, gap 0.184
+Train vs validation (5x10 nested CV) SVM (RBF): train 0.910, validation 0.698 +/- 0.136, gap 0.212
+Train vs validation (5x10 nested CV) Random Forest: train 0.999, validation 0.736 +/- 0.129, gap 0.263
+Train vs validation (5x10 nested CV) Neural Net (MLP): train 0.998, validation 0.790 +/- 0.107, gap 0.208
+Neural net weights: 32 hidden = 7,361; 16 hidden = 3,681; training people per fold ~41
+L1 keeps a median of 10 of 228 features per round (range 5-22)
+  kept in 90% of rounds: Amount of active (beta) waves, side (left) -> healthy
+  kept in 82% of rounds: Share of slow (theta) waves, side (right) -> AD
+  kept in 62% of rounds: Amount of relaxed (alpha) waves, back (right) -> healthy
+  kept in 60% of rounds: Share of relaxed (alpha) waves, back (right) -> healthy
+  kept in 58% of rounds: Share of very fast (gamma) waves, front (middle) -> AD
